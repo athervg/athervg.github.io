@@ -1,381 +1,577 @@
 <!doctype html>
-<html lang="en" id="home">
+<html lang="en" data-theme="dark">
 
 <head>
-
 	<meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Atherv Gole | Data Scientist Portfolio</title>
+	<meta name="description"
+		content="Portfolio of Atherv Gole, a Data Scientist at Amazon and former BI Engineer at AWS. Specialized in data science, machine learning estimation, and analytics pipelines.">
 
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
-	<link rel="stylesheet" href="style.css"
-
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300&family=Lato:wght@700&display=swap" rel="stylesheet">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Jost&display=swap" rel="stylesheet">
-
-
-	
+	<!-- Styling stylesheet -->
+	<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-	<nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+	<!-- Playful animated background blobs -->
+	<div class="bg-blobs">
+		<div class="blob blob-1"></div>
+		<div class="blob blob-2"></div>
+		<div class="blob blob-3"></div>
+	</div>
 
-		<div class="container-fluid d-flex justify-content-around">
-			
-			<a class="navbar-brand text-black-50 ms-2" href="#" id="name-title">
-				Atherv Gole
+	<!-- Navigation Header -->
+	<header class="navbar-custom">
+		<div class="navbar-container">
+			<a class="nav-brand" href="#home" id="name-logo">
+				Atherv<span class="brand-dot"></span>
 			</a>
 
-			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-				<span class = "navbar-toggler-icon"></span>
-			</button>
+			<nav class="nav-menu-wrapper">
+				<ul class="nav-menu" id="page-links">
+					<li class="nav-item">
+						<a class="internal-link active" href="#home">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="internal-link" href="#experience">Experience</a>
+					</li>
+					<li class="nav-item">
+						<a class="internal-link" href="#projects">Projects</a>
+					</li>
+				</ul>
+			</nav>
 
-			<div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
-				<div class="navbar-nav" id="page-links">
-					<a class="nav-link mx-3 internal-link" href="#">
-						<svg id = "homeicon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-door-fill" viewBox="0 0 16 16">
-							<path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
-						</svg>
-						home
-					</a>
-					<a class="nav-link mx-3 internal-link" href="#projects">
-						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-stack" viewBox="0 0 16 16">
-							<path d="m14.12 10.163 1.715.858c.22.11.22.424 0 .534L8.267 15.34a.598.598 0 0 1-.534 0L.165 11.555a.299.299 0 0 1 0-.534l1.716-.858 5.317 2.659c.505.252 1.1.252 1.604 0l5.317-2.66zM7.733.063a.598.598 0 0 1 .534 0l7.568 3.784a.3.3 0 0 1 0 .535L8.267 8.165a.598.598 0 0 1-.534 0L.165 4.382a.299.299 0 0 1 0-.535L7.733.063z"/>
-							<path d="m14.12 6.576 1.715.858c.22.11.22.424 0 .534l-7.568 3.784a.598.598 0 0 1-.534 0L.165 7.968a.299.299 0 0 1 0-.534l1.716-.858 5.317 2.659c.505.252 1.1.252 1.604 0l5.317-2.659z"/>
-						</svg>
-						projects
-					</a>
-					<a class="nav-link mx-3 internal-link" href="#resume">
-						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-earmark-text-fill" viewBox="0 0 16 16">
-							<path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0zM9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1zM4.5 9a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1h-7zM4 10.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zm.5 2.5a.5.5 0 0 1 0-1h4a.5.5 0 0 1 0 1h-4z"/>
-						</svg>
-						resume
-					</a>
-					<a class="nav-link mx-3 internal-link" href="#contact">
-						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-lines-fill" viewBox="0 0 16 16">
-							<path d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-5 6s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H1zM11 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5zm.5 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1h-4zm2 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1h-2zm0 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1h-2z"/>
-						</svg>
-						contact
-					</a>
-				</div>
-			</div>
-
-		</div>
-	</nav>
-
-	<div class="container-fluid" id="body-content">
-
-		<div id="bio-container">
-			
-			<div class="row justify-content-center">
-				<div class="col-md-4">
-					<h1 class="bio-text text-center" id="hi-text">
-						Hi, I'm Atherv.
-					</h1>
-				</div>
-			</div>
-
-			<div class="row justify-content-center mb-2">
-				<div class="col-md-auto">
-					<div class="text-center" id="bio-desc-text">
-						BI Engineer at AWS
-					</div>
-				</div>
-			</div>
-
-			<div class="row justify-content-center mt-2 mb-5" id="bio-button-row">
-
-				<div class="col-md-auto col-sm-1 col-xs-1 col-1 ps-0 pe-0">
-					<div class="d-flex justify-content-center flex-nowrap">
-						<a class="nav-link external-nav-link link-image" href="https://github.com/athervg" target="_blank">
-							<div class="button-container">
-								<img class="rounded-image" src="/assets/github (1).svg" width="45" height="45">
-							</div>
-						</a>
-					</div>
-				</div>
-
-				<div class="col-md-auto col-sm-1 col-xs-1 col-1 ps-0 pe-0">
-					<div class="d-flex justify-content-center flex-nowrap">
-						<a class="nav-link external-nav-link link-image" href="https://www.linkedin.com/in/atherv-gole/" target="_blank">
-							<div class="button-container">
-								<img class="rounded-image" src="/assets/linkedin (1).svg" width="45" height="45">
-							</div>
-						</a>
-					</div>
-				</div>
-
-				<div class="col-md-auto col-sm-1 col-xs-1 col-1 ps-0 pe-0">
-					<div class="d-flex justify-content-center flex-nowrap">
-						<a class="nav-link external-nav-link link-image" href="https://open.spotify.com/artist/4mHKezmNPJVLMVaRmqlaIi" target="_blank">
-							<div class="button-container">
-								<img class="rounded-image" src="/assets/spotify.svg" width="45" height="45">
-							</div>
-						</a>
-					</div>
-				</div>
-
-			</div>
-
-			<div class="row justify-content-center mt-1">
-				<div class="col-md-auto">
-					<div class="text-center" id="button-container">
-						<a href="#projects" class="btn" id="bio-to-projects-btn">
-							projects →
-						</a>
-					</div>
-				</div>
-			</div>
-
-		</div>
-
-
-		<div class="" id='projects-container'>
-
-			<a id="projects"></a>
-
-			<div class="row justify-content-center text-light project-row pt-5 align-items-center"  id="cetlab-paper-row">
-
-				<div class="col-md-2">
-					<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-clipboard-data" viewBox="0 0 16 16">
-						<path d="M4 11a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0v-1zm6-4a1 1 0 1 1 2 0v5a1 1 0 1 1-2 0V7zM7 9a1 1 0 0 1 2 0v3a1 1 0 1 1-2 0V9z"/>
-						<path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
-						<path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+			<div class="nav-controls">
+				<!-- Theme Toggle Switcher -->
+				<button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+					<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+						class="sun-icon">
+						<circle cx="12" cy="12" r="5"></circle>
+						<line x1="12" y1="1" x2="12" y2="3"></line>
+						<line x1="12" y1="21" x2="12" y2="23"></line>
+						<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+						<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+						<line x1="1" y1="12" x2="3" y2="12"></line>
+						<line x1="21" y1="12" x2="23" y2="12"></line>
+						<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+						<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
 					</svg>
-				</div>
-
-				<div class="col-md-3 project-title-col">
-					<div class="project-title-container">
-						<h5 id="project-title-container">"Understanding Inequities in participation in Energy Efficiency Programs for the Public Sector"</h5>
-					</div>
-				</div>
-
-				<div class="col-md-5 project-desc-col">
-					This paper, through the Clean Energy Transformation Lab at UCSB, analyzes the disparities in public sector energy efficiency program participation throughout California. My focus was on city level data, using multivariate polynomial regression on demographic variables to understand determining factors in clean energy program participation.
-					<p><i>The manuscript has been finalized, but this paper has not been published yet.</i></p>
-				</div>
-
-			</div>
-
-			<div class="row justify-content-center text-light project-row align-items-center pt-5" id="dashboards-row">
-
-				<div class="col-md-2">
-					<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-code-slash" viewBox="0 0 16 16">
-						<path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294l4-13zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0zm6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0z"/>
+					<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+						class="moon-icon">
+						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
 					</svg>
-				</div>
-
-				<div class="col-md-3 project-title-col">
-					<div class="project-title-container">
-						<h5>Live Manufacturing and Safety Dashboards</h5>
-					</div>
-				</div>
-
-				<div class="col-md-5 project-desc-col" id="onclick-display-desc">
-					<div class="">
-						I designed and built a multi-page web hosted dashboard app for live manufacturing status, progress, efficiency, and safety data. The app was written in Python, with HTML and CSS for UI, and it contained 4 different dashboards. SQL connection libraries were used to query local DB's, and external data was accessed through REST API's. I later migrated the project to Power BI as the company transitioned to the MS Suite.
-						<i>This project was during an internship at Atomica in Santa Barbara, CA.</i>
-					</div>
-				</div>
-				
+				</button>
 			</div>
-
-			<div class="row justify-content-center text-light project-row pt-5 pb-5 align-items-center" id="wavtagger-row">
-
-				<div class="col-md-2">
-					<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-music-note-list" viewBox="0 0 16 16">
-						<path d="M12 13c0 1.105-1.12 2-2.5 2S7 14.105 7 13s1.12-2 2.5-2 2.5.895 2.5 2z"/>
-						<path fill-rule="evenodd" d="M12 3v10h-1V3h1z"/>
-						<path d="M11 2.82a1 1 0 0 1 .804-.98l3-.6A1 1 0 0 1 16 2.22V4l-5 1V2.82z"/>
-						<path fill-rule="evenodd" d="M0 11.5a.5.5 0 0 1 .5-.5H4a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 .5 7H8a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 .5 3H8a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5z"/>
-					</svg>
-				</div>
-
-				<div class="col-md-3 project-title-col">
-					<div class="project-title-container">
-						<h5>Desktop Application for Audio Sample Management</h5>
-					</div>
-				</div>
-
-				<div class="col-md-5 project-desc-col">
-					For my own personal use, I designed and wrote an Electron app to congregate audio samples in multiple formats and apply automatic organization through custom category tags. Designed to be used simultaneously with any audio software, this application allows for searching by name or tag/category and drag-and-drop functionality of any indexed sample to any application. The app was written in Node.JS with HTML and CSS for UI.
-					<p><i>This was a personal project to build JavaScript, HTML, and CSS skills.</i></p>
-				</div>
-				
-			</div>
-
 		</div>
+	</header>
 
-		<div id="resume-container">
+	<main class="main-wrapper">
 
-			<a id="resume"></a>
-
-
-			<div class="row justify-content-center text-light align-items-center resume-row" id="resume-row-top">
-				<div class="col-3 col-md-3 text-center" id="resume-toprow-picture">
-					<img class="" id="profile-image" src="/assets/city3.jpg" width="250px" height="250px">
+		<!-- Hero Section -->
+		<section id="home" class="hero-grid">
+			<div class="hero-content">
+				<h1>Hey, I'm <span class="gradient-text">Atherv Gole</span>.</h1>
+				<div class="hero-subtitle">
+					Data Scientist <span class="badge-role">at Amazon Application Security</span>
 				</div>
-				<div class="col-6">
-					<div class="ps-3" id="resume-toprow-aboutme">
-						<p><h1>About me.</h1></p>
+				<p class="hero-desc">
+					I build machine learning models and data pipelines to solve complex analytical problems. Currently
+					modeling application size & review estimation systems at Amazon, and formerly optimized reporting
+					and compute efficiency at AWS.
+				</p>
+				<div class="hero-btns">
+					<a href="#experience" class="btn-primary">
+						View Work
+						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+							stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+							<line x1="12" y1="5" x2="12" y2="19"></line>
+							<polyline points="19 12 12 19 5 12"></polyline>
+						</svg>
+					</a>
+					<div class="hero-social-links"
+						style="display: flex; gap: 0.75rem; margin-left: 1rem; align-items: center;">
+						<a href="https://github.com/athervg" target="_blank" class="social-circle-link"
+							aria-label="GitHub" style="width: 44px; height: 44px;">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+								fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+								stroke-linejoin="round">
+								<path
+									d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+								</path>
+							</svg>
+						</a>
+						<a href="https://www.linkedin.com/in/atherv" target="_blank" class="social-circle-link"
+							aria-label="LinkedIn" style="width: 44px; height: 44px;">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+								fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+								stroke-linejoin="round">
+								<path
+									d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+								</path>
+								<rect x="2" y="9" width="4" height="12"></rect>
+								<circle cx="4" cy="4" r="2"></circle>
+							</svg>
+						</a>
+						<a href="https://open.spotify.com/artist/4mHKezmNPJVLMVaRmqlaIi" target="_blank"
+							class="social-circle-link spotify-hover" aria-label="Spotify"
+							style="width: 44px; height: 44px;">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+								fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+								stroke-linejoin="round">
+								<circle cx="12" cy="12" r="10"></circle>
+								<path d="M8 11.5c2.5-1.5 5.5-1.5 8 0"></path>
+								<path d="M7 9.5c3.3-2 6.7-2 10 0"></path>
+								<path d="M9 13.5c1.8-1 4.2-1 6 0"></path>
+							</svg>
+						</a>
 					</div>
-					<div class="ps-3" id="resume-toprow-desc">
-						<p>I'm currently a BI Engineer at AWS in EC2 Core Product Management, where I own reporting and analytics pipelines, and perform analyses for High Performance Computing product teams. </p>
+				</div>
+			</div>
+
+			<div class="hero-visual">
+				<div class="avatar-wrapper">
+					<div class="avatar-frame"></div>
+					<div class="avatar-backdrop"></div>
+					<img class="avatar-img" src="/assets/atherv_photo.jpeg" alt="Atherv Gole">
+					<div class="avatar-status">
+						<span class="status-dot"></span>
+						<span>NYC / San Francisco</span>
 					</div>
-					<div class="ps-3">
-						<div class="button-container" id="">
-							<a href="/assets/AthervGoleResume.pdf" download="AthervGoleResume" class="btn btn-outline-light rounded-pill" id="download-resume-btn">
-								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
-									<path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
-									<path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+				</div>
+			</div>
+		</section>
+
+
+		<!-- Career Experience Section -->
+		<section id="experience" class="scroll-reveal">
+			<h2 class="section-title">Career Experience</h2>
+
+			<div class="experience-container">
+
+				<!-- Timeline Item 1: Amazon AppSec -->
+				<div class="timeline-item">
+					<div class="timeline-dot"></div>
+					<div class="timeline-card">
+						<div class="timeline-header">
+							<div class="timeline-role-info">
+								<h3>Data Scientist</h3>
+								<div class="timeline-meta">
+									<span class="timeline-company">Amazon - Stores Application Security</span>
+									<span>Jun 2026 - Present</span>
+									<span>New York City, NY</span>
+								</div>
+							</div>
+							<button class="timeline-arrow-btn" aria-label="Expand details">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+									fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round">
+									<polyline points="6 9 12 15 18 9"></polyline>
 								</svg>
-								 Download Resume
-							</a>
+							</button>
+						</div>
+						<div class="timeline-content-expand">
+							<div class="timeline-body">
+								<ul class="timeline-bullets">
+									<li>Building application size and review effort estimation models using unsupervised
+										learning methods.</li>
+									<li>Developing custom operational metrics to support leadership reporting and
+										resource/headcount scoping.</li>
+								</ul>
+								<div class="timeline-tags-container">
+									<span class="tech-tag">Unsupervised Learning</span>
+									<span class="tech-tag">Python</span>
+									<span class="tech-tag">SQL</span>
+									<span class="tech-tag">Metrics Engineering</span>
+									<span class="tech-tag">Data Modeling</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Timeline Item 2: AWS BIE II -->
+				<div class="timeline-item">
+					<div class="timeline-dot"></div>
+					<div class="timeline-card">
+						<div class="timeline-header">
+							<div class="timeline-role-info">
+								<h3>Business Intelligence Engineer II</h3>
+								<div class="timeline-meta">
+									<span class="timeline-company">AWS - EC2, Sales, & Music Research</span>
+									<span>Oct 2024 - May 2026</span>
+									<span>San Francisco, CA</span>
+								</div>
+							</div>
+							<button class="timeline-arrow-btn" aria-label="Expand details">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+									fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round">
+									<polyline points="6 9 12 15 18 9"></polyline>
+								</svg>
+							</button>
+						</div>
+						<div class="timeline-content-expand">
+							<div class="timeline-body">
+								<ul class="timeline-bullets">
+									<li>Forecasted region-level compute capacity for High Performance Compute annual
+										planning; analyzed churn and modeled customer growth by cohort and long tail to
+										guide resource allocation.</li>
+									<li>Led app-wide growth experiment analyses with hypothesis testing, and drove scale
+										up/down decisions for features generating $1M+ in new subscription revenue.</li>
+									<li>Built code scraping, analysis, and cost dashboards for AWS-wide daily reporting;
+										identified high-cost, low-engagement assets and optimized workflows, reducing
+										compute minutes by 40%+ and cluster queue time by 70%+.</li>
+								</ul>
+								<div class="timeline-tags-container">
+									<span class="tech-tag">AWS Redshift</span>
+									<span class="tech-tag">Glue</span>
+									<span class="tech-tag">Quicksight</span>
+									<span class="tech-tag">Python</span>
+									<span class="tech-tag">SQL</span>
+									<span class="tech-tag">Spark</span>
+									<span class="tech-tag">Hypothesis Testing</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Timeline Item 3: AWS BIE -->
+				<div class="timeline-item">
+					<div class="timeline-dot"></div>
+					<div class="timeline-card">
+						<div class="timeline-header">
+							<div class="timeline-role-info">
+								<h3>Business Intelligence Engineer</h3>
+								<div class="timeline-meta">
+									<span class="timeline-company">Amazon Web Services</span>
+									<span>Sep 2022 - Oct 2024</span>
+									<span>Seattle, WA</span>
+								</div>
+							</div>
+							<button class="timeline-arrow-btn" aria-label="Expand details">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+									fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round">
+									<polyline points="6 9 12 15 18 9"></polyline>
+								</svg>
+							</button>
+						</div>
+						<div class="timeline-content-expand">
+							<div class="timeline-body">
+								<ul class="timeline-bullets">
+									<li>Designed and built go-to-market campaign measurement strategy, ETL model, and
+										analytics dashboards.</li>
+									<li>Scaled system to cover 6 global campaigns, attributing $15M+ annualized in
+										campaign-influenced sales opportunities.</li>
+								</ul>
+								<div class="timeline-tags-container">
+									<span class="tech-tag">Go-To-Market Strategy</span>
+									<span class="tech-tag">ETL Modeling</span>
+									<span class="tech-tag">Tableau</span>
+									<span class="tech-tag">Redshift</span>
+									<span class="tech-tag">SQL</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Timeline Item 4: HHS Fellow -->
+				<div class="timeline-item">
+					<div class="timeline-dot"></div>
+					<div class="timeline-card">
+						<div class="timeline-header">
+							<div class="timeline-role-info">
+								<h3>Data Analyst Fellow</h3>
+								<div class="timeline-meta">
+									<span class="timeline-company">US Dept. of Health & Human Services</span>
+									<span>Jun 2022 - Aug 2022</span>
+									<span>Remote (CodingItForward)</span>
+								</div>
+							</div>
+							<button class="timeline-arrow-btn" aria-label="Expand details">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+									fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round">
+									<polyline points="6 9 12 15 18 9"></polyline>
+								</svg>
+							</button>
+						</div>
+						<div class="timeline-content-expand">
+							<div class="timeline-body">
+								<ul class="timeline-bullets">
+									<li>Analyzed AI/ML use cases across HHS in partnership with OIG Chief Data Scientist
+										to identify duplicate work and uncover opportunities for cross-agency
+										collaboration.</li>
+									<li>Researched and provided strategic recommendations for the recruitment &
+										retention workstream as part of the HHS 2023 Data Strategy.</li>
+								</ul>
+								<div class="timeline-tags-container">
+									<span class="tech-tag">AI/ML Audit</span>
+									<span class="tech-tag">Policy Strategy</span>
+									<span class="tech-tag">R Studio</span>
+									<span class="tech-tag">Data Integration</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Timeline Item 5: UCSB CET Lab -->
+				<div class="timeline-item">
+					<div class="timeline-dot"></div>
+					<div class="timeline-card">
+						<div class="timeline-header">
+							<div class="timeline-role-info">
+								<h3>Research Assistant</h3>
+								<div class="timeline-meta">
+									<span class="timeline-company">UCSB Clean Energy Transformation Lab</span>
+									<span>Apr 2021 - Jun 2022</span>
+									<span>Santa Barbara, CA</span>
+								</div>
+							</div>
+							<button class="timeline-arrow-btn" aria-label="Expand details">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+									fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+									stroke-linejoin="round">
+									<polyline points="6 9 12 15 18 9"></polyline>
+								</svg>
+							</button>
+						</div>
+						<div class="timeline-content-expand">
+							<div class="timeline-body">
+								<ul class="timeline-bullets">
+									<li>Contributed to published paper studying inequities and underserved areas with
+										respect to public sector clean energy program participation in California.</li>
+									<li>Performed data aggregation, statistical analysis, and spatial data visualization
+										for paper measuring land use efficiency of onshore/offshore wind and solar
+										plants.</li>
+								</ul>
+								<div class="timeline-tags-container">
+									<span class="tech-tag">Spatial GIS</span>
+									<span class="tech-tag">R</span>
+									<span class="tech-tag">Statistical Testing</span>
+									<span class="tech-tag">Data Visualization</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</section>
+
+		<!-- Projects Grid Section -->
+		<section id="projects" class="scroll-reveal">
+			<h2 class="section-title">Academic & Design Projects</h2>
+
+			<div class="projects-grid">
+
+				<!-- Project 1: IOPscience Paper -->
+				<div class="project-card">
+					<span class="project-card-tag">Academic Publication</span>
+					<div class="project-icon-wrap">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+							stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+							<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+						</svg>
+					</div>
+					<h3>Empirical Estimates of Capacity Density</h3>
+					<p>
+						Published co-authored paper in <i>IOPscience</i> measuring capacity densities of solar, onshore,
+						and offshore wind power plants. Synthesized geospatial GIS results and ran statistical
+						validations to estimate measurement accuracy.
+					</p>
+					<div class="project-card-footer">
+						<span class="project-tech-list">GIS • R • Stats</span>
+						<a href="https://iopscience.iop.org" target="_blank" class="project-link">
+							Read Paper
+							<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+								fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+								stroke-linejoin="round">
+								<line x1="5" y1="12" x2="19" y2="12"></line>
+								<polyline points="12 5 19 12 12 19"></polyline>
+							</svg>
+						</a>
+					</div>
+				</div>
+
+				<!-- Project 2: Capstone Model -->
+				<div class="project-card">
+					<span class="project-card-tag">Data Science</span>
+					<div class="project-icon-wrap">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+							stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<line x1="18" y1="20" x2="18" y2="10"></line>
+							<line x1="12" y1="20" x2="12" y2="4"></line>
+							<line x1="6" y1="20" x2="6" y2="14"></line>
+						</svg>
+					</div>
+					<h3>Enterprise Software Adoption Forecasting</h3>
+					<p>
+						Led capstone team in developing and testing product recommendation models using time series
+						customer usage data. Deployed XGBoost and LSTM architectures, achieving a product classification
+						score of >0.8 F1.
+					</p>
+					<div class="project-card-footer">
+						<span class="project-tech-list">Time Series • Python • Spark</span>
+						<span class="project-link" style="opacity: 0.7; cursor: default;">
+							Capstone Project
+						</span>
+					</div>
+				</div>
+
+				<!-- Project 3: WavTagger -->
+				<div class="project-card">
+					<span class="project-card-tag">Desktop Dev</span>
+					<div class="project-icon-wrap">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+							stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M9 18V5l12-2v13"></path>
+							<circle cx="6" cy="18" r="3"></circle>
+							<circle cx="18" cy="16" r="3"></circle>
+						</svg>
+					</div>
+					<h3>WavTagger: Audio Sample Manager</h3>
+					<p>
+						Designed and built a modern Electron app to curate and tag audio samples. Built a clean
+						drag-and-drop workflow allowing seamless sample import into digital audio workstations (DAWs)
+						with instant tag-based searching.
+					</p>
+					<div class="project-card-footer">
+						<span class="project-tech-list">Electron • JS • CSS</span>
+						<a href="https://github.com/athervg" target="_blank" class="project-link">
+							View Code
+							<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+								fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+								stroke-linejoin="round">
+								<line x1="5" y1="12" x2="19" y2="12"></line>
+								<polyline points="12 5 19 12 12 19"></polyline>
+							</svg>
+						</a>
+					</div>
+				</div>
+
+				<!-- Project 4: Atomica Dashboards -->
+				<div class="project-card">
+					<span class="project-card-tag">Data Engineering</span>
+					<div class="project-icon-wrap">
+						<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+							stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+							<line x1="9" y1="3" x2="9" y2="21"></line>
+							<line x1="18" y1="9" x2="3" y2="9"></line>
+						</svg>
+					</div>
+					<h3>Manufacturing Operations Dashboard</h3>
+					<p>
+						Built a web application displaying real-time efficiency and safety metrics. Connected to SQL
+						databases via API. Later led migration of backend connections to Power BI as the company
+						transitioned to MS Suite.
+					</p>
+					<div class="project-card-footer">
+						<span class="project-tech-list">Python • SQL • Power BI</span>
+						<span class="project-link" style="opacity: 0.7; cursor: default;">
+							Internship Project
+						</span>
+					</div>
+				</div>
+
+			</div>
+		</section>
+
+		<!-- Skills & Education Section -->
+		<section id="skills-edu" class="scroll-reveal"
+			style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+			<div>
+				<h2 class="section-title">Education</h2>
+				<div
+					style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; box-shadow: var(--shadow-sm);">
+					<h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-primary);">B.S. Statistics &
+						Data Science</h3>
+					<div
+						style="color: var(--accent-violet); font-weight: 600; font-family: var(--font-heading); margin-bottom: 0.75rem;">
+						University of California, Santa Barbara (UCSB)</div>
+					<p style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary);">
+						Dean's Honors list (Fall 2019, Spring 2019, Spring 2020).
+					</p>
+				</div>
+			</div>
+
+			<div>
+				<h2 class="section-title">Technical Skills</h2>
+				<div style="display: flex; flex-direction: column; gap: 1rem;">
+					<div>
+						<h4
+							style="font-size: 0.95rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; letter-spacing: 0.5px;">
+							Languages</h4>
+						<div class="timeline-tags-container">
+							<span class="tech-tag">Python</span>
+							<span class="tech-tag">SQL</span>
+							<span class="tech-tag">R</span>
+							<span class="tech-tag">Spark</span>
+							<span class="tech-tag">JavaScript (ES6)</span>
+							<span class="tech-tag">HTML5 / CSS3</span>
+						</div>
+					</div>
+					<div>
+						<h4
+							style="font-size: 0.95rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; letter-spacing: 0.5px;">
+							Tools & Datastores</h4>
+						<div class="timeline-tags-container">
+							<span class="tech-tag">AWS (EMR, Redshift, Glue, SageMaker, QuickSight)</span>
+							<span class="tech-tag">Jupyter</span>
+							<span class="tech-tag">Git</span>
+							<span class="tech-tag">Tableau</span>
+							<span class="tech-tag">Excel / GSheets</span>
 						</div>
 					</div>
 				</div>
 			</div>
+		</section>
 
-
-			<div class="row text-light justify-content-center align-items-center resume-row" id="experience-title-row">
-
-			</div>
-
-			<div class="row text-light justify-content-center align-items-center resume-row pt-3" id="experience-entries">
-				
-				<div class="col-md-1 text-center" id="atomica-entry-svg">
-					<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-bar-chart-fill" viewBox="0 0 16 16">
-						<path d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1v-3zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V2z"/>
+		<!-- Footer / Contact Info -->
+		<footer
+			style="padding: 4rem 0 3rem; border-top: 1px solid var(--border-color); margin-top: 6rem; text-align: center; position: relative;">
+			<div
+				style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem; margin-bottom: 2rem; font-size: 0.95rem; font-weight: 500;">
+				<a href="mailto:atherv.gole@gmail.com"
+					style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); transition: color 0.3s;"
+					onmouseover="this.style.color='var(--accent-teal)'"
+					onmouseout="this.style.color='var(--text-secondary)'">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+						style="color: var(--accent-teal);">
+						<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+						<polyline points="22,6 12,13 2,6"></polyline>
 					</svg>
-				</div>
-
-				<div class="col-md-2 text-center jost" id="atomica-entry-left">
-					<div class="" id="atomica-data">
-						<h5 class="">
-							Data Analytics Intern
-						</h5>
-						<h7>
-							Jan 2021 - Sep 2021
-						</h7>
-						<h6 class="">
-							<i>Atomica - Santa Barbara, CA</i>
-						</h6>
-					</div>
-				</div>
-
-				<div class="col-md-3 pb-3" id="atomica-entry-right">
-					Worked with Director of Manufacturing, VP of Operations, and Director of Facilities to build and deploy custom performance and safety dashboards network wide.
-				</div>
-				
-				<div class="col-md-1 text-center" id="atomica-entry2-svg">
-					<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-pc-display" viewBox="0 0 16 16">
-						<path fill-rule="evenodd" d="M8 1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V1Zm1 13.5a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0Zm2 0a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0ZM9.5 1a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5ZM9 3.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5ZM1.5 2A1.5 1.5 0 0 0 0 3.5v7A1.5 1.5 0 0 0 1.5 12H6v2h-.5a.5.5 0 0 0 0 1H7v-4H1.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7V2H1.5Z"/>
+					<span>atherv.gole@gmail.com</span>
+				</a>
+				<a href="tel:9259846212"
+					style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); transition: color 0.3s;"
+					onmouseover="this.style.color='var(--accent-teal)'"
+					onmouseout="this.style.color='var(--text-secondary)'">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+						style="color: var(--accent-teal);">
+						<path
+							d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+						</path>
 					</svg>
-				</div>
-
-				<div class="col-md-2 text-center jost" id="atomica-entry2-left">
-					<h5 class="">
-						IT Intern
-					</h5>
-					<h7>
-						Sep 2020 - Dec 2020
-					</h7>
-					<h6 class="">
-						<i>Atomica - Santa Barbara, CA</i>
-					</h6>
-				</div>
-
-				<div class="col-md-3 pb-3" id="atomica-entry2-right">
-					Worked with IT Director in setup, installation, and maintenance of cleanroom PC's and new fab tools. Provided interrim training for new IT specialists as hired.
-				</div>
-
+					<span>925-984-6212</span>
+				</a>
 			</div>
+		</footer>
 
-			<div class="row text-light justify-content-center align-items-center resume-row pt-3 pb-5">
+	</main>
 
-				<div class="col-md-1 text-center" id="cetlab-entry-svg">
-					<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-recycle" viewBox="0 0 16 16">
-						<path d="M9.302 1.256a1.5 1.5 0 0 0-2.604 0l-1.704 2.98a.5.5 0 0 0 .869.497l1.703-2.981a.5.5 0 0 1 .868 0l2.54 4.444-1.256-.337a.5.5 0 1 0-.26.966l2.415.647a.5.5 0 0 0 .613-.353l.647-2.415a.5.5 0 1 0-.966-.259l-.333 1.242-2.532-4.431zM2.973 7.773l-1.255.337a.5.5 0 1 1-.26-.966l2.416-.647a.5.5 0 0 1 .612.353l.647 2.415a.5.5 0 0 1-.966.259l-.333-1.242-2.545 4.454a.5.5 0 0 0 .434.748H5a.5.5 0 0 1 0 1H1.723A1.5 1.5 0 0 1 .421 12.24l2.552-4.467zm10.89 1.463a.5.5 0 1 0-.868.496l1.716 3.004a.5.5 0 0 1-.434.748h-5.57l.647-.646a.5.5 0 1 0-.708-.707l-1.5 1.5a.498.498 0 0 0 0 .707l1.5 1.5a.5.5 0 1 0 .708-.707l-.647-.647h5.57a1.5 1.5 0 0 0 1.302-2.244l-1.716-3.004z"/>
-					</svg>
-				</div>
-
-				<div class="col-md-2 text-center jost" id="cetlab-entry-left">
-					<div class="" id="atomica-data">
-						<h5 class="">
-							Research Assistant - Data Analysis
-						</h5>
-						<h7>
-							Dec 2020 - <i>Present</i>
-						</h7>
-						<h6 class="">
-							<i>Clean Energy Transformation Lab - UCSB</i>
-						</h6>
-					</div>
-				</div>
-
-				<div class="col-md-3 pb-3" id="clas-entry-right">
-					Data analysis and visualization work as part of CET Lab, worked on the undergraduate teams for two project groups, one of which is in the process of publication.
-				</div>
-
-				<div class="col-md-1 text-center" id="clas-entry-svg">
-					<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
-						<path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
-						<path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5v11z"/>
-					</svg>
-				</div>
-
-				<div class="col-md-2 text-center jost" id="atomica-entry-left">
-					<div class="" id="atomica-data">
-						<h5 class="">
-							Group and Drop-in Statistics Tutor
-						</h5>
-						<h7>
-							Oct 2020 - <i>Present</i>
-						</h7>
-						<h6 class="">
-							<i>CLAS - UCSB</i>
-						</h6>
-					</div>
-				</div>
-
-				<div class="col-md-3 pb-3" id="atomica-entry-right">
-					Group tutor for UCSB Campus Learning Assistance Services's Statistics & Economics department. Currently tutoring for introductory statistics lecture.
-				</div>
-
-			</div>
-
-		</div>
-
-		<div id="contact-container">
-			<a id="contact"></a>
-
-			<div class="row justify-content-end align-items-end contact-row pb-4"  id="contact-row-top">
-				<div class="col-4 align-items-end">
-					<div class="jost pb-2">
-						<h3 class="text-end">Atherv Gole</h3>
-					</div>
-					<h6 class="text-end">
-					agole@ucsb.edu
-					</h6>
-					<h6 class="text-end">
-						(925)-984-6212
-					</h6>
-				</div>
-			</div>
-
-		</div>
-
-	</div>
-
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj" crossorigin="anonymous"></script>
+	<!-- Custom Script JS -->
+	<script src="index.js"></script>
 </body>
+
+</html>
