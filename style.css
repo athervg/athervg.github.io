@@ -194,7 +194,7 @@ strong { font-weight: 600 }
     font: bold 13px/1 Arial, sans-serif;
 }
 .company-mark img { width: 88%; height: auto }
-.company-mark img[src$="aws.webp"] { width: 75% }
+.company-mark img[src$="aws-2025.svg"] { width: 75% }
 .timeline-header { display: flex; align-items: center; gap: 10px; cursor: pointer }
 .timeline-role-info { flex: 1; position: relative }
 .timeline-meta { display: flex; flex-wrap: wrap; gap: 0 14px; color: var(--body); font-size: 14px; margin-top: 7px }
