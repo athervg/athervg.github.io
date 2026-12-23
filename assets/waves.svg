@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="blue" x2=".2" y2="1">
+      <stop stop-color="#518aff" stop-opacity=".5"/>
+      <stop offset=".65" stop-color="#8ecfff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#abcfff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".1" y2="1">
+      <stop stop-color="white" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mist" x2=".8" y2=".4">
+      <stop stop-color="#739bff" stop-opacity=".35"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#61baff" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#edge)" stroke-width="1.5">
+    <path fill="url(#blue)" d="M-20 420C420 786 1020 665 1460 60V930H-20Z"/>
+    <path fill="url(#mist)" d="M-20 337C398 870 1120 458 1460 248V650C780 330 380 874-20 575Z"/>
+    <path fill="url(#blue)" d="M-20 684C510 374 956 757 1460 164V930H-20Z"/>
+    <path fill="url(#edge)" opacity=".64" d="M-20 508C384 863 1026 330 1460 433V930H-20Z"/>
+    <path fill="url(#blue)" opacity=".55" d="M-20 721C432 450 1070 710 1460 328V930H-20Z"/>
+  </g>
+</svg>
